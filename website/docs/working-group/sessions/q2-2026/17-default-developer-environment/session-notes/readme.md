@@ -13,6 +13,10 @@ A working-group discussion on what the **default developer environment** on Card
 
 Cardano currently offers many ways to build and test, but there is **no universally accepted "default path."** This session maps those options, weighs their trade-offs, and proposes a recommended flow for newcomers, intermediate builders, and production teams.
 
+:::note Update, January 2027
+Blockfrost [is shutting down](https://blog.blockfrost.io/blockfrost-is-shutting-down/) and no longer accepts new accounts, so point 2 of the [strawman recommendation](#strawman-recommendation) below can no longer be followed. The default agreed in [issue 462](https://github.com/IntersectMBO/developer-experience/issues/462) is **Koios on Preprod** for tutorials on a test network, **Yaci DevKit** on your own computer, and **Demeter** for existing Blockfrost code. The rest of this page is kept as a record of the session.
+:::
+
 ---
 
 ## Why this matters
